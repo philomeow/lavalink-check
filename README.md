@@ -20,7 +20,7 @@ NODES = [
 },
 ]
 # 執行方式
-**python nuke.py**
+**python lavalink.py**
 # 檢測狀態說明
  * 🟢 [線上]：HTTP 200，顯示延遲（ms）與 /version 回應內容前 80 字元
  * 🟡 [密碼錯誤]：HTTP 401
